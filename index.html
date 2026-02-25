@@ -505,6 +505,132 @@
             white-space: nowrap;
         }
 
+        /* Instructor Section */
+        .instructor-section {
+            background: linear-gradient(180deg, rgba(255, 107, 0, 0.03) 0%, transparent 100%);
+        }
+
+        .instructor-content {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .instructor-image-wrapper {
+            position: relative;
+        }
+
+        .instructor-image-wrapper::before {
+            content: '';
+            position: absolute;
+            top: -8px;
+            left: -8px;
+            right: -8px;
+            bottom: -8px;
+            background: var(--gradient-primary);
+            border-radius: 24px;
+            z-index: 0;
+            opacity: 0.6;
+        }
+
+        .instructor-image-wrapper::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--dark-card);
+            border-radius: 20px;
+            z-index: 0;
+        }
+
+        .instructor-image {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            border-radius: 20px;
+            position: relative;
+            z-index: 1;
+            display: block;
+        }
+
+        .instructor-info h3 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+            line-height: 1;
+        }
+
+        .instructor-role {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.8rem;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+        }
+
+        .instructor-info p {
+            font-size: 1.05rem;
+            line-height: 1.9;
+            color: var(--text-muted);
+            margin-bottom: 15px;
+        }
+
+        .instructor-info strong {
+            color: var(--primary-light);
+        }
+
+        .instructor-stats {
+            display: flex;
+            gap: 30px;
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid var(--dark-border);
+        }
+
+        .instructor-stat {
+            text-align: center;
+        }
+
+        .instructor-stat-value {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .instructor-stat-label {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 4px;
+        }
+
+        @media (max-width: 768px) {
+            .instructor-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .instructor-image {
+                height: 350px;
+            }
+
+            .instructor-stats {
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            .instructor-stat {
+                flex: 1;
+                min-width: 80px;
+            }
+        }
+
         /* Curriculum / Modules */
         .modules-grid {
             display: grid;
@@ -1102,6 +1228,50 @@
                                 <div class="speed-bar-fill"></div>
                             </div>
                             <span class="speed-label">95%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructor Section -->
+    <section class="instructor-section" id="instrutor">
+        <div class="container">
+            <div class="reveal" style="text-align: center; margin-bottom: 60px;">
+                <span class="section-label">Instrutor</span>
+                <h2 class="section-title">Quem vai te <span style="color: var(--primary);">guiar</span></h2>
+                <div class="section-divider" style="margin: 20px auto 0;"></div>
+            </div>
+
+            <div class="instructor-content reveal">
+                <div class="instructor-image-wrapper">
+                    <img src="img/autor.png" alt="Michel - Instrutor do Curso de Diagn&oacute;stico Avan&ccedil;ado" class="instructor-image">
+                </div>
+                <div class="instructor-info">
+                    <h3>Michel</h3>
+                    <div class="instructor-role">Especialista em Diagn&oacute;stico Automotivo</div>
+                    <p>
+                        Profissional com vasta experi&ecirc;ncia em <strong>diagn&oacute;stico automotivo avan&ccedil;ado</strong>, atuando h&aacute; anos na &aacute;rea de repara&ccedil;&atilde;o e manuten&ccedil;&atilde;o de ve&iacute;culos com foco em alta performance e precis&atilde;o.
+                    </p>
+                    <p>
+                        Fundador do <strong>CTA</strong>, Michel j&aacute; formou centenas de profissionais que hoje atuam com excel&ecirc;ncia nas suas oficinas. Sua metodologia combina <strong>teoria aplicada, sequ&ecirc;ncia l&oacute;gica e engenharia reversa</strong>, proporcionando aos alunos uma vis&atilde;o completa do diagn&oacute;stico moderno.
+                    </p>
+                    <p>
+                        Reconhecido pela did&aacute;tica objetiva e pela capacidade de transformar conceitos complexos em conhecimento pr&aacute;tico, Michel &eacute; refer&ecirc;ncia quando o assunto &eacute; <strong>velocidade e assertividade no diagn&oacute;stico</strong>.
+                    </p>
+                    <div class="instructor-stats">
+                        <div class="instructor-stat">
+                            <div class="instructor-stat-value">15+</div>
+                            <div class="instructor-stat-label">Anos de experi&ecirc;ncia</div>
+                        </div>
+                        <div class="instructor-stat">
+                            <div class="instructor-stat-value">500+</div>
+                            <div class="instructor-stat-label">Alunos formados</div>
+                        </div>
+                        <div class="instructor-stat">
+                            <div class="instructor-stat-value">30+</div>
+                            <div class="instructor-stat-label">Turmas realizadas</div>
                         </div>
                     </div>
                 </div>
